@@ -1,8 +1,8 @@
 これは相違のwikiです！！
+
 # 企画について
-* 追加予定  
-[企画書](https://drive.google.com/file/d/17mclpYZfQDygkpYKPlMlAmSMkVwJkk8g/view?usp=sharing)
-# 機能について
-1. 機能1
+* [[企画概要]]
+* [[ゲーム概要]]
+
 # 今後の予定
 [wiki編集](https://style.potepan.com/articles/31873.html)
