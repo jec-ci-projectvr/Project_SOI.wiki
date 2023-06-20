@@ -1,5 +1,5 @@
 これは相違のwikiです！！
-# 概要
+# 企画について
 * 追加予定  
 [企画書](https://drive.google.com/file/d/17mclpYZfQDygkpYKPlMlAmSMkVwJkk8g/view?usp=sharing)
 # 機能について
