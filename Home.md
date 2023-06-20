@@ -1,6 +1,4 @@
 これは相違のwikiです！！
-* [[Home]]
-  * [[acount]]
 # 概要
 * 追加予定  
 [企画書](https://drive.google.com/file/d/17mclpYZfQDygkpYKPlMlAmSMkVwJkk8g/view?usp=sharing)
