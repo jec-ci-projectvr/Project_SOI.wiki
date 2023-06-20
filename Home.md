@@ -1,3 +1,3 @@
 Welcome to the Project_SOI wiki!
 * [[Home]]
-  * [[test]]
+  * [[acount]]
